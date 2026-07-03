@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gajender Kumar — Full-Stack Developer & Problem Solver</title>
+<meta name="description" content="Portfolio of Gajender Kumar, Full-Stack Developer & Problem Solver — B.Tech Robotics & AI student building web apps and exploring AI.">
+ <link rel="stylesheet" type="text/css" href="style.css">
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<!-- Bootstrap 5 -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+
+
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="#home">GAJENDER<span class="dot">.</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <ul class="navbar-nav align-items-lg-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item ms-lg-2 mt-2 mt-lg-0"><a class="btn-cta" href="#contact">Hire Me</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero" id="home">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <span class="hero-eyebrow"><span class="pulse"></span> Open to opportunities</span>
+        <h1>Hi, I'm <span class="accent">Gajender Kumar</span></h1>
+        <p class="tagline">Full-Stack Developer &amp; Problem Solver</p>
+        <p class="desc">Passionate about coding, building web apps, and exploring AI. Currently a B.Tech
+          (Robotics &amp; Artificial Intelligence) student turning ideas into working software, one project
+          at a time.</p>
+        <div class="d-flex flex-wrap gap-3">
+          <a href="#projects" class="btn-fill-blue">View Projects</a>
+          <a href="#contact" class="btn-outline-blue">Contact Me</a>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="code-window">
+          <div class="bar"><span></span><span></span><span></span></div>
+          <pre><span class="cmt">// about-me.js</span>
+<span class="kw">const</span> developer <span class="kw">=</span> {
+  name: <span class="str">"Gajender Kumar"</span>,
+  role: <span class="str">"Full-Stack Developer"</span>,
+  loves: [<span class="str">"JavaScript"</span>, <span class="str">"AI"</span>, <span class="str">"Problem Solving"</span>],
+  cgpa: <span class="str">7.9</span>,
+  status: <span class="str">"building..."</span><span class="cursor">&nbsp;</span>
+};</pre>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about">
+  <div class="container">
+    <span class="eyebrow reveal">/ About</span>
+    <h2 class="section-title reveal">A little bit <span class="muted">about me.</span></h2>
+    <div class="row g-5 align-items-start">
+      <div class="col-lg-6 reveal">
+        <p style="font-size:1.05rem; color:var(--gray); line-height:1.8;">
+          I'm a second-year B.Tech student specialising in Robotics &amp; Artificial Intelligence at
+          CGC University. I enjoy turning problems into clean, working code — whether that's a
+          full-stack web app, a small automation script, or an AI experiment. I'm currently
+          maintaining a <strong style="color:var(--ink)">7.9 CGPA</strong> while steadily building
+          projects that push my skills further.
+        </p>
+        <div class="cgpa-badge mt-3">
+          <span class="num">7.9</span><span style="font-size:.8rem;font-weight:600;">Current CGPA</span>
+        </div>
+      </div>
+      <div class="col-lg-6 reveal">
+        <div class="about-card">
+          <div class="about-row">
+            <i class="bi bi-person-fill"></i>
+            <div><div class="label">Name</div><div class="value">Gajender Kumar</div></div>
+          </div>
+          <div class="about-row">
+            <i class="bi bi-geo-alt-fill"></i>
+            <div><div class="label">Address</div><div class="value">Mahendragarh, Haryana, India</div></div>
+          </div>
+          <div class="about-row">
+            <i class="bi bi-mortarboard-fill"></i>
+            <div><div class="label">Education</div>
+              <div class="value">B.Tech (2nd Year), Robotics &amp; Artificial Intelligence — CGC University</div>
+            </div>
+          </div>
+          <div class="about-row">
+            <i class="bi bi-bar-chart-fill"></i>
+            <div><div class="label">Current CGPA</div><div class="value">7.9</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills -->
+<section class="section-alt" id="skills">
+  <div class="container">
+    <span class="eyebrow reveal">/ Skills</span>
+    <h2 class="section-title reveal">Tools I work <span class="muted">with.</span></h2>
+    <div class="row g-4">
+      <div class="col-md-4 reveal">
+        <div class="skill-card">
+          <div class="icon-wrap"><i class="bi bi-code-slash"></i></div>
+          <h3>Frontend</h3>
+          <div>
+            <span class="badge-skill">HTML</span>
+            <span class="badge-skill">CSS</span>
+            <span class="badge-skill">JavaScript</span>
+            <span class="badge-skill">Bootstrap</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="skill-card">
+          <div class="icon-wrap"><i class="bi bi-hdd-network-fill"></i></div>
+          <h3>Backend</h3>
+          <div>
+            <span class="badge-skill">Node.js</span>
+            <span class="badge-skill">Express</span>
+            <span class="badge-skill">MongoDB</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="skill-card">
+          <div class="icon-wrap"><i class="bi bi-tools"></i></div>
+          <h3>Other</h3>
+          <div>
+            <span class="badge-skill">Git</span>
+            <span class="badge-skill">APIs</span>
+            <span class="badge-skill">Canvas Drawing</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+  <div class="container">
+    <span class="eyebrow reveal">/ Projects</span>
+    <h2 class="section-title reveal">Things I've <span class="muted">built.</span></h2>
+
+    <div class="row g-4">
+
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="project-card">
+          <div class="project-thumb"><span class="tag-float">Banking</span><i class="bi bi-credit-card-2-front"></i></div>
+          <div class="project-body">
+            <h3>ATM App</h3>
+            <p>A simulated ATM interface for cash withdrawal, deposit, and balance check with basic
+              transaction validation.</p>
+            <div class="tech-row">
+              <span class="tech-chip">HTML</span><span class="tech-chip">CSS</span><span class="tech-chip">JavaScript</span>
+            </div>
+            <div class="project-actions">
+              <a href="#" target="_blank" rel="noopener" class="btn-live"><i class="bi bi-box-arrow-up-right"></i> Live</a>
+              <a href="https://github.com/gajenderyadav644-spec/atm-app" target="_blank" rel="noopener" class="btn-gh"><i class="bi bi-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="project-card">
+          <div class="project-thumb"><span class="tag-float">Productivity</span><i class="bi bi-journal-text"></i></div>
+          <div class="project-body">
+            <h3>Notes App</h3>
+            <p>A clean notes-taking app to create, edit, and delete notes instantly, with data saved
+              locally in the browser.</p>
+            <div class="tech-row">
+              <span class="tech-chip">HTML</span><span class="tech-chip">CSS</span><span class="tech-chip">JavaScript</span>
+            </div>
+            <div class="project-actions">
+              <a href="#" target="_blank" rel="noopener" class="btn-live"><i class="bi bi-box-arrow-up-right"></i> Live</a>
+              <a href="https://github.com/gajenderyadav644-spec/notes-app" target="_blank" rel="noopener" class="btn-gh"><i class="bi bi-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="project-card">
+          <div class="project-thumb"><span class="tag-float">Utility</span><i class="bi bi-calculator"></i></div>
+          <div class="project-body">
+            <h3>Kanban Board</h3>
+            <p>A responsive Kanban board for managing tasks with drag-and-drop functionality and a clean interface.</p>
+            <div class="tech-row">
+              <span class="tech-chip">HTML</span><span class="tech-chip">CSS</span><span class="tech-chip">JavaScript</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://gajenderyadav644-spec.github.io/Kanban-Board/" target="_blank" rel="noopener" class="btn-live"><i class="bi bi-box-arrow-up-right"></i> Live</a>
+              <a href="https://github.com/gajenderyadav644-spec/kanban-board" target="_blank" rel="noopener" class="btn-gh"><i class="bi bi-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="project-card">
+          <div class="project-thumb"><span class="tag-float">Clone</span><i class="bi bi-film"></i></div>
+          <div class="project-body">
+            <h3>Netflix Clone</h3>
+            <p>A front-end clone of Netflix's browsing experience — hero banner, movie rows, and a
+              responsive layout across devices.</p>
+            <div class="tech-row">
+              <span class="tech-chip">HTML</span><span class="tech-chip">CSS</span><span class="tech-chip">JavaScript</span><span class="tech-chip">API</span>
+            </div>
+            <div class="project-actions">
+              <a href="#" target="_blank" rel="noopener" class="btn-live"><i class="bi bi-box-arrow-up-right"></i> Live</a>
+              <a href="https://github.com/gajenderyadav644-spec/netflix-clone" target="_blank" rel="noopener" class="btn-gh"><i class="bi bi-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="project-card">
+          <div class="project-thumb"><span class="tag-float">Full-Stack</span><i class="bi bi-hospital"></i></div>
+          <div class="project-body">
+            <h3>Hospital CRUD App</h3>
+            <p>A full-stack app to manage patient records — create, read, update, and delete data with
+              a MongoDB-backed REST API.</p>
+            <div class="tech-row">
+              <span class="tech-chip">Node.js</span><span class="tech-chip">Express</span><span class="tech-chip">MongoDB</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://gajenderyadav644-spec.github.io/Hospital-Patient-Record-/ " target="_blank" rel="noopener" class="btn-live"><i class="bi bi-box-arrow-up-right"></i> Live</a>
+              <a href="https://github.com/gajenderyadav644-spec/hospital-crud-app" target="_blank" rel="noopener" class="btn-gh"><i class="bi bi-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="section-alt" id="contact">
+  <div class="container">
+    <div class="contact-wrap">
+      <div class="row g-5">
+        <div class="col-lg-7">
+          <span class="eyebrow reveal">/ Contact</span>
+          <h2 class="section-title reveal" style="margin-bottom:1.5rem;">Let's work <span class="muted" style="color:#8A93AC;">together.</span></h2>
+          <form id="contactForm" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label">Name</label>
+                <input type="text" class="form-control" id="cName" placeholder="Your name" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control" id="cEmail" placeholder="you@example.com" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Mobile No.</label>
+                <input type="tel" class="form-control" id="cMobile" placeholder="+91 XXXXX XXXXX" pattern="[0-9+\-\s]{7,15}" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Subject</label>
+                <input type="text" class="form-control" id="cSubject" placeholder="Let's talk about...">
+              </div>
+              <div class="col-12">
+                <label class="form-label">Message</label>
+                <textarea class="form-control" id="cMessage" rows="4" placeholder="Write your message..." required></textarea>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn-submit">Send Message</button>
+                <div id="formStatus"></div>
+              </div>
+            </div>
+          </form>
+        </div>
+        <div class="col-lg-5 contact-side">
+          <span class="eyebrow reveal">/ Reach Me</span>
+          <a href="mailto:gajenderyadav644@gmail.com" class="contact-link">
+            <i class="bi bi-envelope-fill"></i> gajenderyadav644@gmail.com
+          </a>
+          <a href="https://www.linkedin.com/in/gajender-y5564" target="_blank" rel="noopener" class="contact-link">
+            <i class="bi bi-linkedin"></i> LinkedIn Profile
+          </a>
+          <a href="https://github.com/gajenderyadav644-spec/" target="_blank" rel="noopener" class="contact-link">
+            <i class="bi bi-github"></i> GitHub Profile
+          </a>
+          <a href="tel:+919050183767" class="contact-link">
+            <i class="bi bi-telephone-fill"></i> +91 90501 83767
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+    <span>&copy; <span id="year"></span> Gajender Kumar. All rights reserved.</span>
+    <div class="footer-icons">
+      <a href="mailto:gajenderyadav644@gmail.com"><i class="bi bi-envelope-fill"></i></a>
+      <a href="https://www.linkedin.com/in/gajender-y5564" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i></a>
+      <a href="https://github.com/gajenderyadav644-spec/" target="_blank" rel="noopener"><i class="bi bi-github"></i></a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
