@@ -431,3 +431,53 @@
     .hero h1{font-size:2.1rem;}
     .project-actions{flex-direction:column;}
   }
+  #resume {
+  background-color: #f8f9fa;   /* light background like other sections */
+  border-radius: 8px;
+}
+
+#resume h2 {
+  font-weight: 600;
+  color: #0d6efd;   /* same blue as buttons */
+}
+
+#resume p {
+  margin-bottom: 20px;
+  font-size: 18px;
+  color: #555;
+}
+.certificate-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.certificate-item {
+  display: flex;
+  align-items: center;
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 8px;
+  transition: transform 0.2s ease;
+}
+
+.certificate-item:hover {
+  transform: translateY(-3px);
+}
+
+.certificate-icon {
+  font-size: 30px;
+  color: #0d6efd;
+  margin-right: 15px;
+}
+
+.certificate-content h3 {
+  margin: 0;
+  font-weight: 600;
+  color: #333;
+}
+
+.certificate-content p {
+  margin: 5px 0;
+  color: #666;
+}
